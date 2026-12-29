@@ -18,15 +18,14 @@ $\tiny\color{#8f97f2}{\textsf{anyprns}}$
 
 <br>
 
-$${\color{#7dd3fc}\large\textbf{— links —}}$$
-
+<div align="center">
 <a href="https://quietlight.straw.page">
-  <img src="https://img.shields.io/badge/LINK_1-1e1b4b?style=for-the-badge&logoColor=a5b4fc" alt="Link 1" />
+  <img src="https://img.shields.io/badge/STRAWPAGE-1e1b4b?style=for-the-badge&logoColor=a5b4fc" alt="Link 1" />
 </a>
 <a href="https://blaaaaadexd.atabook.org">
-  <img src="https://img.shields.io/badge/LINK_2-312e81?style=for-the-badge&logoColor=c4b5fd" alt="Link 2" />
+  <img src="https://img.shields.io/badge/ATA-312e81?style=for-the-badge&logoColor=c4b5fd" alt="Link 2" />
 </a>
 
-<br><br
+<br><br>
 
  [![Untitled357-20261229213253.png](https://i.postimg.cc/6QRVJt1X/Untitled357-20261229213253.png)](https://postimg.cc/t1qnFQjS)
