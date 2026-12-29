@@ -13,7 +13,14 @@ $\tiny\color{#8f97f2}{\textsf{anyprns}}$
 <p align="center">$\tiny\color{#bad5f7}{\textsf{Filipino!}}$
  
 ---
-<p align="center">$\tiny\color{#8f97f2}{\textsf{DNI -16 - 27+ y.o / BASIC DNI LIST}}$
+<p align="center">$\tiny\color{#8f97f2}{\textsf{Links}}$
 
+
+<p align="center">
+  <sub><a href="https://quietlight.straw.page">strawpage</a></sub>
+</p>
+<p align="center">
+  <sub><a href="https://blaaaaadexd.atabook.org">ata</a></sub>
+</p>
 
  [![Untitled357-20261229213253.png](https://i.postimg.cc/6QRVJt1X/Untitled357-20261229213253.png)](https://postimg.cc/t1qnFQjS)
