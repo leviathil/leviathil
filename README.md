@@ -6,7 +6,7 @@
 
 
 $\tiny\color{#8f97f2}{\textsf{anyprns}}$ 
-<p align="center">$\tiny\color{#bad5f7}{\textsf{17}}$ <p align="right">$\tiny\color{#8f97f2}{\textsf{lithromantic pan}}$
+<p align="center">$\tiny\color{#bad5f7}{\textsf{18}}$ <p align="right">$\tiny\color{#8f97f2}{\textsf{lithromantic pan}}$
 
 
 
